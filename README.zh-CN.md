@@ -1,5 +1,3 @@
-<a href="https://ugvly.github.io/"><img align="right" src="https://ugvly.github.io/assets/images/profile.webp" width="18%" alt="姜洲的个人主页" /></a>
-
 # 姜洲
 
 [个人主页](https://ugvly.github.io/) · [简历](https://ugvly.github.io/cv/index.html) · [English](https://github.com/UGVly/UGVly/blob/main/README.md)

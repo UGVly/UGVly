@@ -1,5 +1,3 @@
-<a href="https://ugvly.github.io/"><img align="right" src="https://ugvly.github.io/assets/images/profile.webp" width="18%" alt="Zhou Jiang’s homepage" /></a>
-
 # Zhou Jiang
 
 [Homepage](https://ugvly.github.io/) · [CV](https://ugvly.github.io/cv/index.html) · [中文](https://github.com/UGVly/UGVly/blob/main/README.zh-CN.md)
