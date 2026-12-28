@@ -8,7 +8,7 @@ The Chinese University of Hong Kong, Shenzhen
 
 Advised by [Prof. Zhen Liu](https://itszhen.com/) and [Prof. Yandong Wen](https://ydwen.github.io/). Currently a Multimodal Algorithm Intern at Alibaba Group.
 
-I earned two bachelor’s degrees from South China University of Technology, one in Computer Science and one in Finance. As an undergraduate, I also spent over a year as a visiting student at Westlake University, advised by [Prof. Yandong Wen](https://ydwen.github.io/).
+I earned bachelor’s degrees in Computer Science and Finance from South China University of Technology. As an undergraduate, I also spent over a year as a visiting student at Westlake University, advised by [Prof. Yandong Wen](https://ydwen.github.io/).
 
 My research focuses on acceleration and post-training for generative models (Image/Video & LLM), as well as representation learning. I’ve recently become interested in agentic systems and recursive self-improvement (RSI).
 
