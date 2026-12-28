@@ -8,13 +8,14 @@
 
 我的导师是[刘圳教授](https://itszhen.com/)和[温研东教授](https://ydwen.github.io/)。目前，我在阿里巴巴集团担任多模态算法实习生。
 
-此前，我在华南理工大学获得了计算机科学和金融学两个学士学位。本科期间，我还在西湖大学做了一年多的访问学生，师从[温研东教授](https://ydwen.github.io/)。
+此前，我在华南理工大学获得了计算机科学和金融学两个学士学位。本科期间，我还在西湖大学做了一年多的访问学生，师从[温研东教授](https://ydwen.github.io/)和[刘圳教授](https://itszhen.com/)。
 
 我主要研究图像和视频生成模型及大语言模型的加速与后训练，也关注表征学习。最近，我对智能体系统和递归自我改进（RSI）产生了兴趣。
 
 欢迎学术交流与合作！我也在寻找暑期实习机会。[联系我！联系我！联系我！](mailto:jiangzhou130@hotmail.com)
 
-[jiangzhou130@hotmail.com](mailto:jiangzhou130@hotmail.com) · 微信 [JiangZhouIsMe](https://ugvly.github.io/assets/images/wechat-qr.jpg) · [+86 15062675639](https://ugvly.github.io/#contact)
+[jiangzhou130@hotmail.com](mailto:jiangzhou130@hotmail.com) · [zhoujiang@link.cuhk.edu.cn](mailto:zhoujiang@link.cuhk.edu.cn)<br>
+微信 [JiangZhouIsMe](https://ugvly.github.io/assets/images/wechat-qr.jpg) · [+86 15062675639](https://ugvly.github.io/#contact)
 
 ## 论文
 
@@ -68,5 +69,6 @@ Zeyuan Ma, Zhiguang Cao, **Zhou Jiang**, Hongshu Guo, Yue-Jiao Gong<br>
 
 ## 联系
 
-[jiangzhou130@hotmail.com](mailto:jiangzhou130@hotmail.com) · 微信 [JiangZhouIsMe](https://ugvly.github.io/assets/images/wechat-qr.jpg) · [+86 15062675639](https://ugvly.github.io/#contact) · 中国 · 深圳<br>
+[jiangzhou130@hotmail.com](mailto:jiangzhou130@hotmail.com) · [zhoujiang@link.cuhk.edu.cn](mailto:zhoujiang@link.cuhk.edu.cn)<br>
+微信 [JiangZhouIsMe](https://ugvly.github.io/assets/images/wechat-qr.jpg) · [+86 15062675639](https://ugvly.github.io/#contact) · 中国 · 深圳<br>
 [简历](https://ugvly.github.io/cv/index.html) · [DrPO](https://ugvly.github.io/DrPO/) · [OPGD](https://ugvly.github.io/OPGD/) · [香港中文大学（深圳）](https://www.cuhk.edu.cn/en)

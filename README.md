@@ -8,13 +8,14 @@ The Chinese University of Hong Kong, Shenzhen
 
 Advised by [Prof. Zhen Liu](https://itszhen.com/) and [Prof. Yandong Wen](https://ydwen.github.io/). Currently a Multimodal Algorithm Intern at Alibaba Group.
 
-I earned bachelor’s degrees in Computer Science and Finance from South China University of Technology. As an undergraduate, I also spent over a year as a visiting student at Westlake University, advised by [Prof. Yandong Wen](https://ydwen.github.io/).
+I earned bachelor’s degrees in Computer Science and Finance from South China University of Technology. I also spent over a year as a visiting student at Westlake University, advised by [Prof. Yandong Wen](https://ydwen.github.io/) and [Prof. Zhen Liu](https://itszhen.com/).
 
 My research focuses on acceleration and post-training for generative models (Image/Video & LLM), as well as representation learning. I’ve recently become interested in agentic systems and recursive self-improvement (RSI).
 
 I’d love to exchange ideas and collaborate on research. I’m also looking for summer internship opportunities. [Contact me! Contact me! Contact me!](mailto:jiangzhou130@hotmail.com)
 
-[jiangzhou130@hotmail.com](mailto:jiangzhou130@hotmail.com) · WeChat [JiangZhouIsMe](https://ugvly.github.io/assets/images/wechat-qr.jpg) · [+86 15062675639](https://ugvly.github.io/#contact)
+[jiangzhou130@hotmail.com](mailto:jiangzhou130@hotmail.com) · [zhoujiang@link.cuhk.edu.cn](mailto:zhoujiang@link.cuhk.edu.cn)<br>
+WeChat [JiangZhouIsMe](https://ugvly.github.io/assets/images/wechat-qr.jpg) · [+86 15062675639](https://ugvly.github.io/#contact)
 
 ## Publications
 
@@ -68,5 +69,6 @@ Research Intern · Yue-Jiao Gong
 
 ## Contact
 
-[jiangzhou130@hotmail.com](mailto:jiangzhou130@hotmail.com) · WeChat [JiangZhouIsMe](https://ugvly.github.io/assets/images/wechat-qr.jpg) · [+86 15062675639](https://ugvly.github.io/#contact) · Shenzhen, China<br>
+[jiangzhou130@hotmail.com](mailto:jiangzhou130@hotmail.com) · [zhoujiang@link.cuhk.edu.cn](mailto:zhoujiang@link.cuhk.edu.cn)<br>
+WeChat [JiangZhouIsMe](https://ugvly.github.io/assets/images/wechat-qr.jpg) · [+86 15062675639](https://ugvly.github.io/#contact) · Shenzhen, China<br>
 [CV](https://ugvly.github.io/cv/index.html) · [DrPO](https://ugvly.github.io/DrPO/) · [OPGD](https://ugvly.github.io/OPGD/) · [CUHK-Shenzhen](https://www.cuhk.edu.cn/en)
